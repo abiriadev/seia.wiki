@@ -1,5 +1,1 @@
-# Contacts
-
-- [Repository](https://github.com/abiriadev/seia)
-- [Official Documentation](https://seia.dev)
-- [Official Discord](https://discord.gg/xuSH6QuQwG)
+[Wiki Home](https://github.com/abiriadev/seia/wiki) • [How to edit GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content) • [Repository](https://github.com/abiriadev/seia) • [Official Documentation](https://seia.dev) • [Official Discord](https://discord.gg/xuSH6QuQwG)
